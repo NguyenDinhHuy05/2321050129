@@ -32,6 +32,10 @@
                     <td><?php echo $row['userName'] ?></td>
                     <td><?php echo $row['email'] ?></td>
                     <td><?php echo $row['numberPhone'] ?></td>
+                    <td>
+                        <a  href="index.php?trang=capnhattaikhoan&id=<?php echo $row['id'] ?>">Sửa</a>
+                        <a class="xoa" href="index.php?trang=xoataikhoan&id=<?php echo $row['id'] ?>">Xóa</a>
+                    </td>
                 </tr>
                 <?php 
             }

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            * {
+                margin:0 ;
+                padding: 0;
+            
+            }
+
+            header {
+                display:flex ;
+                justify-content: space-between;
+                align-items: center;
+                margin: 10px 15px;
+                height:20px;
+                border-radius: 3px;
+                border:1px solid rgba(0, 0,0, 0.7);
+                padding: 10px;
+                background-color: pink;
+                .header_left {
+                    display: flex;
+                    a {
+                        margin: 6px;
+                        padding:3px 50px 3px 10px;
+                        background-color:rgb(118, 112, 112);
+                        border-radius: 7px;
+                        text-decoration: none;
+                        color:black;
+                    }
+                    ul {
+                        display:flex;
+                        list-style-type: none;
+                        padding:8px 25px 8px 10px;
+                        color:black;
+                        li {
+                            padding: 0px 10px ;
+                        }
+                    }
+                }
+                .header_right {
+                    button {
+                        margin: 6px;
+                        padding:3px 50px 3px 10px;
+                        background-color:rgb(118, 112, 112);
+                        border-radius: 7px;
+                        color:black;
+                    }
+                }
+
+
+            }
+
+            main {
+                width:95% ;
+                margin: 20px auto;
+                .main_title {
+                    
+                    display:flex ;
+                    justify-content: space-between;
+                    background-color: pink;
+                    padding:10px ;
+                    border-radius:15px ;
+                    height: 220px;
+                    .main_title_left {
+                        flex:1;
+                        background-color: rgb(227, 120, 138);
+                        margin-right: 10px;
+                        border-radius: 10px;
+                        padding:30px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        h2 {
+                            padding-bottom: 20px;
+                            font-size: 28px;
+                        }
+                        p {
+                            font-size: 15px;
+
+                        }
+                        a {
+                            font-size: 16px;
+                            text-decoration: none;
+                            color : black ;
+                            padding: 11px;
+                            border-radius: 6px;
+                            background-color: rgb(113, 109, 109);
+                            width:200px;
+                        }
+                    }
+                    .main_title_right {
+                        flex:1;
+                        margin-left: 10px;
+
+                        img {
+                            width:100% ;
+                            height:100%;
+                            border-radius: 10px;
+                        }
+                    }
+                }
+                .main_content {
+                    margin-top: 30px;
+                    height: 300px;
+                    h2 {
+                        margin-bottom: 10px;
+                    }
+                    .main_content_list {
+                        display: flex;
+                        justify-content: space-between;
+                        height:90%;
+                        .main_content_items{
+                            width: 33%;
+                            padding: 10px;
+                            background-color: pink;
+                            border-radius: 10px;
+                            img {
+                                width:100%;
+                                height:100%;
+                            }
+                        }
+                        .mr_5px {
+                            margin: 0px 10px;
+                        }
+                    }
+                }
+            }
+
+            footer {
+                border:1px solid rgba(0, 0,0, 0.7);
+                display:flex ;
+                align-items: center;
+                margin:30px 15px 0px 15px;
+                height:26px;
+                border-radius: 6px;
+                padding: 8px;
+                background-color: pink;
+                h3 {
+                    margin-left: 3px;
+                }
+                p {
+                    margin-left: 10px;
+                    margin-right: 10px;
+                }
+                ul {
+                    display:flex ;
+
+                    li{
+                        margin-left: 40px;
+                        a {
+                            text-decoration: none;
+                            color: black;
+                        }
+                    }
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="header_left">
+                <a href="helloKitty.jpg">LOGO</a>
+                    <ul>
+                        <li>TRANG CHỦ</li>
+                        <li>GIỚI THIỆU</li>
+                        <li>DỊCH VỤ</li>
+                        <li>TIN TỨC</li>
+                        <li>LIÊN HỆ</li>
+                    </ul>
+            </div>
+            <div class="header_right">
+                <button>NÚT CTA</button>
+            </div>
+        </header>
+
+        <main>  
+            <div class="main_title">
+                <div class="main_title_left">
+                    <div>
+                        <h2>TIÊU ĐỀ / THÔNG ĐIỆP CHÍNH</h2>
+                        <p>Mô tả ngắn giới thiệu nội dung trang web</p>
+                    </div>
+                    <a href="">Tìm hiểu</a>
+                </div>
+                <div class="main_title_right">
+                    <img src="helloKitty.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="main_content">
+                <h2>NỘI DUNG NỔI BẬT </h2>
+                <div class="main_content_list">
+                    <div class="main_content_items">
+                        <img src="helloKitty.jpg" alt="">
+                    </div>
+                    <div class="main_content_items mr_5px">
+                        <img src="helloKitty.jpg" alt="">
+                    </div>
+                    <div class="main_content_items">
+                        <img src="helloKitty.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <h3>FOOTER:</h3>
+            <p>ĐỊA CHỈ : 18 PHỐ VIÊN</p>
+            <p>EMAIL:  MODIACHAT@GMAIL.COM</p>
+            <p>SDT: 0123456789 </p>
+            <ul>
+                <li><a href="">LIÊN KẾT</a></li>
+                <li>BẢN QUYỀN</li>
+            </ul>
+        </footer>
+    </body>
+</html>

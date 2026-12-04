@@ -64,6 +64,21 @@
                 case "addAccouts":
                     include("addAcc.php");
                     break;
+                case "xoataikhoan":
+                    include("xoataikhoan.php");
+                    break;
+                case "capnhattaikhoan":
+                    include("capnhattaikhoan.php");
+                    break;
+                case "suatheloai":
+                    include("suatheloai.php");
+                    break;
+                case "xoatheloai":
+                    include("xoatheloai.php");
+                    break;
+                case "themtheloai":
+                    include("themtheloai.php");
+                    break;
                 case "dangxuat":
                     session_destroy();
                     header('location: login.php');
