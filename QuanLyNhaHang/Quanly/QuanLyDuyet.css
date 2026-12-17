@@ -1,0 +1,148 @@
+.QuanLyDuyet_wrap {
+    --duyet-card-bg: rgba(255, 255, 255, 0.9);
+    --duyet-line: rgba(0, 0, 0, 0.14);
+    --duyet-subtext: rgba(0, 0, 0, 0.65);
+    --duyet-ok-bg: #dcfce7;
+    --duyet-ok-color: #15803d;
+    --duyet-no-bg: #fee2e2;
+    --duyet-no-color: #b91c1c;
+
+    width: 100%;
+    color: var(--main-text);
+    .scroll {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+    .QuanLyDuyet_tabbar {
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid var(--duyet-line);
+        margin-bottom: 16px;
+
+        .QuanLyDuyet_tab {
+            padding: 10px 6px 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--main-text);
+            border-bottom: 3px solid var(--button--color);
+        }
+    }
+
+    .QuanLyDuyet_header {
+        margin-bottom: 16px;
+
+        h2 {
+            font-size: 22px;
+            color: var(--main-text);
+        }
+
+        p {
+            margin-top: 4px;
+            font-size: 13px;
+            color: var(--duyet-subtext);
+        }
+    }
+
+    .QuanLyDuyet_card {
+        background-color: var(--duyet-card-bg);
+        border: 1px solid var(--duyet-line);
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 16px;
+
+        h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: var(--main-text);
+        }
+
+        .QuanLyDuyet_table_scroll {
+            max-height: 280px;
+            overflow-y: auto;
+            overflow-x: auto;
+
+            &::-webkit-scrollbar {
+                width: 6px;
+                height: 6px;
+            }
+
+            &::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            &::-webkit-scrollbar-thumb {
+                background: rgba(0, 0, 0, 0.2);
+                border-radius: 4px;
+            }
+
+            &::-webkit-scrollbar-thumb:hover {
+                background: rgba(0, 0, 0, 0.35);
+            }
+
+            .QuanLyDuyet_table {
+                th {
+                    position: sticky;
+                    top: 0;
+                    z-index: 2;
+                    background-color: var(--duyet-card-bg);
+                }
+            }
+        }
+
+        .QuanLyDuyet_table {
+            width: 100%;
+            border-collapse: collapse;
+
+            th {
+                text-align: left;
+                padding: 8px 10px;
+                font-size: 12px;
+                color: var(--duyet-subtext);
+                border-bottom: 1px solid var(--duyet-line);
+            }
+
+            td {
+                padding: 10px;
+                font-size: 14px;
+                color: var(--main-text);
+                border-bottom: 1px solid var(--duyet-line);
+            }
+
+            tr:last-child td {
+                border-bottom: none;
+            }
+
+            .QuanLyDuyet_badge {
+                display: inline-block;
+                padding: 3px 8px;
+                border-radius: 6px;
+                font-size: 12px;
+                font-weight: 600;
+                background-color: rgba(0, 0, 0, 0.06);
+                color: var(--main-text);
+            }
+
+            .QuanLyDuyet_btn_accept {
+                padding: 5px 10px;
+                border: none;
+                border-radius: 6px;
+                background-color: var(--duyet-ok-bg);
+                color: var(--duyet-ok-color);
+                font-size: 13px;
+                font-weight: 600;
+                cursor: pointer;
+            }
+
+            .QuanLyDuyet_btn_reject {
+                padding: 5px 10px;
+                border: none;
+                border-radius: 6px;
+                background-color: var(--duyet-no-bg);
+                color: var(--duyet-no-color);
+                font-size: 13px;
+                font-weight: 600;
+                cursor: pointer;
+            }
+        }
+    }
+}

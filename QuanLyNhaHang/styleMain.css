@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--main-text);
+}
+
+:root {
+    --main-color: pink;
+    --main-text: black;
+    --button--color: red;
+    --text--buttoncolor: #ffffff;
+}
+
+#khuQuanLy {
+    display: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    border-bottom: 1px solid #ddd;
+    background-color: var(--main-color);
+
+    .header_left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        img {
+            height: 40px;
+            width: 40px;
+            border-radius: 6px;
+        }
+
+        .brand {
+            h3 {
+                font-size: 16px;
+                color: var(--main-text);
+            }
+
+            p {
+                font-size: 12px;
+                color: var(--main-text);
+                opacity: 0.6;
+            }
+        }
+    }
+
+    .header_right {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        .role {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            p {
+                margin-left: 2px;
+                font-size: 10px;
+                color: var(--main-text);
+                opacity: 0.6;
+            }
+
+            .role_name {
+                padding: 6px 10px;
+                border: none;
+                border-radius: 6px;
+                background-color: var(--button--color);
+                font-weight: bold;
+                font-size: 12px;
+                color: var(--text--buttoncolor);
+            }
+        }
+
+        button {
+            position: relative;
+            background-color: var(--button--color);
+            color: var(--text--buttoncolor);
+            border: none;
+            padding: 8px 10px;
+            border-radius: 8px;
+            cursor: pointer;
+
+            span {
+                position: absolute;
+                top: -5px;
+                right: -5px;
+                background-color: var(--button--color);
+                color: var(--text--buttoncolor);
+                font-size: 11px;
+                padding: 3px 6px;
+                border-radius: 50%;
+            }
+        }
+
+        .user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .avatar {
+                width: 34px;
+                height: 34px;
+                background-color: var(--button--color);
+                color: var(--text--buttoncolor);
+                font-weight: bold;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .user_info {
+                color: var(--main-text);
+
+                p {
+                    font-size: 14px;
+                    color: var(--main-text);
+                }
+
+                span {
+                    font-size: 12px;
+                    color: var(--main-text);
+                    opacity: 0.6;
+                }
+            }
+        }
+
+        a {
+            color: var(--main-text);
+        }
+
+        time {
+            color: var(--main-text);
+        }
+
+        .header_actions {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 6px;
+
+            .btn_dangxuat {
+                background-color: var(--button--color);
+                color: var(--text--buttoncolor);
+                border: none;
+                padding: 5px 12px;
+                border-radius: 6px;
+                font-size: 13px;
+                font-weight: bold;
+                cursor: pointer;
+                width:100px;
+            }
+
+            a {
+                text-decoration: none;
+                text-align: center;
+                display: none;
+                background-color: var(--button--color);
+                color: var(--text--buttoncolor);
+                border: none;
+                padding: 5px 12px;
+                border-radius: 6px;
+                font-size: 13px;
+                font-weight: bold;
+                width:100px;
+                cursor: pointer;
+            }
+        }
+    }
+}

@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+:root {
+    --main-color: pink;
+    --main-text: black;
+    --button--color: yellow;
+}
+
+body {
+    padding: 12px 24px;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--main-text);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+
+    .ThuNgan_left {
+        flex:1;
+
+        .ThuNgan_nav {
+            border-bottom: 3px solid var(--button--color);
+            display: inline-block;
+            padding: 10px 5px 6px;
+
+            h4 {
+                font-size: 15px;
+            }
+        }
+
+        .ThuNgan_main {
+            margin-top: 16px;
+
+            .main_header {
+                h3 {
+                    font-size: 20px;
+                }
+
+                p {
+                    padding-top: 5px;
+                    font-size: 14px;
+                    opacity: 0.6;
+                }
+            }
+
+            .main_listCheckout {
+                margin-top: 20px;
+                border: 1px solid rgba(0, 0, 0, 0.6);
+                border-radius: 6px;
+                padding: 10px;
+                background-color: rgba(255, 255, 255, 0.8);
+
+                .main_listCheckout_title {
+                    font-size: 15px;
+                }
+
+                .main_listCheckout_item {
+                    border: 1px solid var(--button--color);
+                    border-radius: 6px;
+                    padding: 8px;
+                    margin-top: 10px;
+
+                    .main_table_name {
+                        display: block;
+                        font-size: 18px;
+                        padding-bottom: 4px;
+                    }
+
+                    .main_table_info {
+                        font-size: 13px;
+                    }
+
+                    .main_table_bill {
+                        opacity: 0.7;
+                        padding-top: 5px;
+                    }
+                }
+            }
+        }
+    }
+
+    .ThuNgan_right {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .Right_bill {
+            border: 1px solid rgba(0, 0, 0, 0.6);
+            border-radius: 6px;
+            padding: 14px;
+            background-color: rgba(255, 255, 255, 0.85);
+
+            .Right_bill_header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-bottom: 10px;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+
+                h3 {
+                    font-size: 16px;
+                }
+
+                p {
+                    opacity: 0.6;
+                    font-size: 13px;
+                }
+            }
+
+            .Right_bill_list {
+                padding: 10px 0;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+
+                .Right_bill_items {
+                    display: flex;
+                    justify-content: space-between;
+                    padding: 5px 0;
+                }
+            }
+
+            .Right_bill_pay {
+                padding: 10px 0;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.6);
+
+                .Right_bill_temptotal,
+                .Right_bill_surcharge {
+                    display: flex;
+                    justify-content: space-between;
+                    padding: 4px 0;
+                }
+            }
+
+            .Right_bill_total {
+                display: flex;
+                justify-content: space-between;
+                padding-top: 10px;
+
+                b {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        .Right_voucher {
+            border: 1px solid rgba(0, 0, 0, 0.6);
+            border-radius: 6px;
+            padding: 14px;
+            background-color: rgba(255, 255, 255, 0.85);
+
+            h3 {
+                font-size: 16px;
+                margin-bottom: 10px;
+            }
+
+            .Right_voucher1 {
+                display: flex;
+                gap: 8px;
+                margin-bottom: 8px;
+
+                input {
+                    padding: 7px 10px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 6px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                }
+
+                input[type="number"] {
+                    width: 90px;
+                }
+
+                input[type="text"] {
+                    flex: 1;
+                }
+
+                button {
+                    padding: 7px 14px;
+                    border: 1px solid rgba(0, 0, 0, 0.4);
+                    border-radius: 6px;
+                    background-color: var(--button--color);
+                    color: var(--main-text);
+                    cursor: pointer;
+                }
+            }
+
+            p {
+                font-size: 12px;
+                opacity: 0.65;
+                margin-bottom: 10px;
+            }
+
+           .Right_voucher2 {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+
+                b {
+                    padding: 5px 10px;
+                    border-radius: 6px;
+                    background-color: var(--main-color);
+                    font-size: 13px;
+                }
+
+                button {
+                    padding: 4px 10px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 6px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .Right_pay {
+            border: 1px solid rgba(0, 0, 0, 0.6);
+            border-radius: 6px;
+            padding: 14px;
+            background-color: rgba(255, 255, 255, 0.85);
+
+            h3 {
+                font-size: 16px;
+                margin-bottom: 10px;
+            }
+
+            .Right_pay_method {
+                display: flex;
+                gap: 8px;
+                margin-bottom: 12px;
+
+                button {
+                    padding: 7px 14px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 6px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                    color: var(--main-text);
+                    cursor: pointer;
+                }
+            }
+
+            .Right_pay_methodBank {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                margin-bottom: 12px;
+
+                label {
+                    font-size: 13px;
+                }
+
+                input {
+                    padding: 7px 10px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 6px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                }
+
+                p {
+                    font-size: 12px;
+                    opacity: 0.65;
+                }
+            }
+
+            .Right_pay_cofirm {
+                padding: 9px 16px;
+                border: 1px solid rgba(0, 0, 0, 0.4);
+                border-radius: 6px;
+                background-color: var(--button--color);
+                color: var(--main-text);
+                cursor: pointer;
+            }
+        }
+    }
+}

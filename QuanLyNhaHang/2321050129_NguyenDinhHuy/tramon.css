@@ -1,0 +1,161 @@
+.TraMon_overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+
+    .TraMon_box {
+        width: 100%;
+        max-width: 620px;
+        background-color: #ffffff;
+        color: var(--main-text);
+        border: 1px solid rgba(0, 0, 0, 0.6);
+        border-radius: 8px;
+        padding: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+        .TraMon_header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+
+            h3 {
+                font-size: 17px;
+                color: var(--main-text);
+            }
+
+            .TraMon_close {
+                padding: 5px 10px;
+                border: 1px solid rgba(0, 0, 0, 0.35);
+                border-radius: 6px;
+                text-decoration: none;
+                color: var(--main-text);
+                font-size: 13px;
+                background-color: rgba(255, 255, 255, 0.9);
+            }
+        }
+
+        .TraMon_alert_error {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #b91c1c;
+            background-color: #fef2f2;
+            color: #b91c1c;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .TraMon_list {
+            max-height: 320px;
+            overflow-y: auto;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+            padding-bottom: 8px;
+
+            .TraMon_row {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 12px;
+                padding: 10px 0;
+                border-bottom: 1px dashed rgba(0, 0, 0, 0.12);
+
+                &:last-child {
+                    border-bottom: none;
+                }
+
+                .TraMon_info {
+                    flex: 1;
+
+                    .TraMon_name {
+                        font-size: 15px;
+                        font-weight: 600;
+                        color: var(--main-text);
+                    }
+
+                    .TraMon_meta {
+                        font-size: 12px;
+                        opacity: 0.7;
+                        margin-top: 3px;
+                        color: var(--main-text);
+                    }
+                }
+
+                .TraMon_qty_control {
+                    display: flex;
+                    align-items: center;
+                    gap: 6px;
+
+                    button {
+                        width: 30px;
+                        height: 30px;
+                        border: 1px solid rgba(0, 0, 0, 0.35);
+                        border-radius: 6px;
+                        background-color: var(--button--color);
+                        color: var(--text--buttoncolor);
+                        cursor: pointer;
+                        font-size: 15px;
+                    }
+
+                    input[type="number"] {
+                        width: 66px;
+                        padding: 6px 8px;
+                        text-align: center;
+                        border: 1px solid rgba(0, 0, 0, 0.35);
+                        border-radius: 6px;
+                        background-color: rgba(255, 255, 255, 0.95);
+                        color: var(--main-text);
+                    }
+                }
+            }
+        }
+
+        .TraMon_footer {
+            margin-top: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            input[type="text"] {
+                width: 100%;
+                padding: 8px 10px;
+                border: 1px solid rgba(0, 0, 0, 0.35);
+                border-radius: 6px;
+                background-color: rgba(255, 255, 255, 0.95);
+                color: var(--main-text);
+            }
+
+            .TraMon_actions {
+                display: flex;
+                justify-content: flex-end;
+                gap: 8px;
+
+                .TraMon_btn_cancel {
+                    padding: 8px 14px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 6px;
+                    text-decoration: none;
+                    color: var(--main-text);
+                    font-size: 14px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                }
+
+                .TraMon_btn_confirm {
+                    padding: 8px 16px;
+                    border: 1px solid rgba(0, 0, 0, 0.4);
+                    border-radius: 6px;
+                    background-color: var(--button--color);
+                    color: var(--text--buttoncolor);
+                    font-size: 14px;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}

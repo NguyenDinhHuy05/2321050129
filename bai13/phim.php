@@ -1,3 +1,13 @@
+<?php
+    $sqlfilms = "SELECT f.*, d.name_director, GROUP_CONCAT(g.name_genre SEPARATOR ', ') AS name_genre
+                 FROM `films` f
+                 JOIN `director` d ON f.director_id = d.id
+                 JOIN `film_genre` fg ON f.id = fg.film_id
+                 JOIN `genre` g ON fg.genre_id = g.id
+                 GROUP BY f.id, f.name_film, f.time_film, f.release_year, f.introduce, f.director_id, d.name_director";
+    $ketQuafilms = mysqli_query($conn, $sqlfilms);
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,18 +32,11 @@
             <th>thời lượng</th>
             <th>năm sản xuất</th>
             <th>giới thiệu</th>
+            <th>Thể loại</th>
             <th>đạo diễn</th>
         </tr>
-        <?php
-            $sqlfilms = "SELECT * FROM `films`";
-            $sqlUsers = "SELECT * FROM `users`";
-            $sqldirector = "SELECT * FROM `director`";
-            $ketQuafilms = mysqli_query($conn, $sqlfilms);
-            $ketQuaUsers = mysqli_query($conn, $sqlUsers);
-            $ketQuadirector = mysqli_query($conn, $sqldirector);
-            $rowusers = mysqli_fetch_assoc($ketQuaUsers);
-            
-            while($rowfilms = mysqli_fetch_assoc($ketQuafilms)){         
+        <?php      
+            while($rowfilms = mysqli_fetch_assoc($ketQuafilms)){        
                 ?>
                 <tr>
                     <td><?php echo $rowfilms['id'] ?></td>
@@ -41,14 +44,8 @@
                     <td><?php echo $rowfilms['time_film'] ?></td>
                     <td><?php echo $rowfilms['release_year'] ?></td>
                     <td><?php echo $rowfilms['introduce'] ?></td>
-                    <td><?php 
-                        mysqli_data_seek($ketQuadirector, 0);
-                        while($rowdirector = mysqli_fetch_assoc($ketQuadirector)){
-                            if($rowdirector['id']==$rowfilms['director_id']){
-                                echo $rowdirector['name_director'];
-                            }
-                        }
-                    ?></td>
+                    <td><?php echo $rowfilms['name_genre'] ?></td>
+                    <td><?php echo $rowfilms['name_director'] ?></td>
                 </tr>
                 <?php 
             }

@@ -1,0 +1,37 @@
+.Tkmenu_wrap {
+    width: 100%;
+
+    .Tkmenu_tabs {
+        display: flex;
+        gap: 24px;
+        margin-bottom: 16px;
+
+        .Tkmenu_tab {
+            text-decoration: none;
+            display: inline-block;
+            padding: 10px 5px 6px;
+            border-bottom: 3px solid transparent;
+
+            h4 {
+                font-size: 15px;
+                color: var(--main-text);
+            }
+        }
+
+        .Tkmenu_tab.active {
+            border-bottom: 3px solid var(--button--color);
+        }
+        .Tkmenu_wrap .Tkmenu_tabs .Tkmenu_exit {
+            margin-left: auto;
+            color: #ef4444;
+        }
+
+        .Tkmenu_wrap .Tkmenu_tabs .Tkmenu_exit:hover {
+            color: #dc2626;
+        }
+    }
+
+    .Tkmenu_body {
+        width: 100%;
+    }
+}

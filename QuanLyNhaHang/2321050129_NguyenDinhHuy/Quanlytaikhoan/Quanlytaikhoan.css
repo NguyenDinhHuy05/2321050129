@@ -1,0 +1,142 @@
+.QLTK_wrap {
+    color: var(--main-text);
+
+    .QLTK_thongbao {
+        padding: 8px 12px;
+        margin-bottom: 12px;
+        border-radius: 6px;
+        background-color: rgba(255, 255, 255, 0.9);
+        border: 1px solid var(--button--color);
+        color: var(--main-text);
+        font-size: 13px;
+    }
+
+    .QLTK_khung {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+
+        .QLTK_form {
+            flex: 1;
+            border: 1px solid rgba(0, 0, 0, 0.6);
+            border-radius: 6px;
+            padding: 14px;
+            background-color: rgba(255, 255, 255, 0.85);
+
+            h3 {
+                font-size: 16px;
+                margin-bottom: 12px;
+                color: var(--main-text);
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+
+                div {
+                    p {
+                        font-size: 13px;
+                        margin-bottom: 4px;
+                        color: var(--main-text);
+                    }
+
+                    input[type="text"],
+                    select {
+                        width: 100%;
+                        padding: 7px 10px;
+                        border: 1px solid rgba(0, 0, 0, 0.35);
+                        border-radius: 6px;
+                        background-color: rgba(255, 255, 255, 0.9);
+                        color: var(--main-text);
+                    }
+                }
+
+                .QLTK_check {
+                    display: flex;
+                    align-items: center;
+                    gap: 6px;
+                    margin-top: 4px;
+
+                    span {
+                        font-size: 13px;
+                        color: var(--main-text);
+                    }
+                }
+
+                .QLTK_nut {
+                    display: flex;
+                    gap: 8px;
+                    margin-top: 6px;
+
+                    button {
+                        padding: 8px 14px;
+                        border: 1px solid rgba(0, 0, 0, 0.4);
+                        border-radius: 6px;
+                        background-color: var(--button--color);
+                        color: var(--text--buttoncolor);
+                        cursor: pointer;
+                    }
+
+                    a {
+                        padding: 8px 14px;
+                        border: 1px solid rgba(0, 0, 0, 0.35);
+                        border-radius: 6px;
+                        background-color: rgba(255, 255, 255, 0.9);
+                        color: var(--main-text);
+                        text-decoration: none;
+                        font-size: 13px;
+                    }
+                }
+            }
+        }
+
+        .QLTK_bang {
+            flex: 2;
+            border: 1px solid rgba(0, 0, 0, 0.6);
+            border-radius: 6px;
+            padding: 14px;
+            background-color: rgba(255, 255, 255, 0.85);
+
+            h3 {
+                font-size: 16px;
+                margin-bottom: 12px;
+                color: var(--main-text);
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+
+                th,
+                td {
+                    padding: 8px;
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+                    text-align: left;
+                    font-size: 13px;
+                    color: var(--main-text);
+                }
+
+                .QLTK_sua {
+                    padding: 4px 8px;
+                    border-radius: 5px;
+                    background-color: var(--button--color);
+                    color: var(--text--buttoncolor);
+                    text-decoration: none;
+                    font-size: 12px;
+                    margin-right: 4px;
+                }
+
+                .QLTK_xoa {
+                    padding: 4px 8px;
+                    border: 1px solid rgba(0, 0, 0, 0.35);
+                    border-radius: 5px;
+                    background-color: rgba(255, 255, 255, 0.9);
+                    color: var(--main-text);
+                    text-decoration: none;
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}
